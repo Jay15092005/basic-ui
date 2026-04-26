@@ -186,32 +186,33 @@ function App() {
               <div
                 className="relative h-[220px] rounded-md border border-[#e5e7eb] bg-slate-400 bg-cover bg-center"
                 style={{
-                  backgroundImage:
-                    "url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=80')",
+                  backgroundImage: "url('/map-2d-topo.png')",
+                  backgroundSize: '135% auto',
+                  backgroundPosition: 'center',
                 }}
               >
-                <div className="absolute inset-0 rounded-md bg-slate-900/25" />
-                <div className="absolute left-16 top-36 text-xs font-semibold text-white">ALPHA-1</div>
-                <div className="absolute right-16 top-9 text-xs font-semibold text-white">BRAVO-2</div>
+                <div className="absolute inset-0 rounded-md bg-white/10" />
+                <div className="absolute left-16 top-36 text-xs font-semibold text-black">ALPHA-1</div>
+                <div className="absolute right-16 top-9 text-xs font-semibold text-black">BRAVO-2</div>
                 <svg viewBox="0 0 1000 320" className="absolute inset-0 h-full w-full">
                   <polygon points="120,250 430,190 190,95" fill="rgba(59,130,246,0.28)" />
                   <polygon points="855,60 610,130 790,230" fill="rgba(132,204,22,0.28)" />
-                  <line x1="180" y1="214" x2="808" y2="92" stroke="#ffffff" strokeDasharray="6 4" strokeWidth="2" />
+                  <line x1="180" y1="214" x2="808" y2="92" stroke="#111827" strokeDasharray="6 4" strokeWidth="2" />
                   <g transform="translate(180 214)">
                     <circle cx="0" cy="0" r="11" fill="rgba(255,255,255,0.18)" />
-                    <line x1="-12" y1="16" x2="0" y2="-20" stroke="#f8fafc" strokeWidth="3" strokeLinecap="round" />
-                    <line x1="12" y1="16" x2="0" y2="-20" stroke="#f8fafc" strokeWidth="3" strokeLinecap="round" />
-                    <line x1="-7" y1="-2" x2="7" y2="-2" stroke="#f8fafc" strokeWidth="2" strokeLinecap="round" />
-                    <circle cx="0" cy="-20" r="2.5" fill="#f8fafc" />
+                    <line x1="-12" y1="16" x2="0" y2="-20" stroke="#111827" strokeWidth="3" strokeLinecap="round" />
+                    <line x1="12" y1="16" x2="0" y2="-20" stroke="#111827" strokeWidth="3" strokeLinecap="round" />
+                    <line x1="-7" y1="-2" x2="7" y2="-2" stroke="#111827" strokeWidth="2" strokeLinecap="round" />
+                    <circle cx="0" cy="-20" r="2.5" fill="#111827" />
                   </g>
                   <g transform="translate(808 92)">
                     <circle cx="0" cy="0" r="11" fill="rgba(255,255,255,0.18)" />
-                    <line x1="-12" y1="16" x2="0" y2="-20" stroke="#f8fafc" strokeWidth="3" strokeLinecap="round" />
-                    <line x1="12" y1="16" x2="0" y2="-20" stroke="#f8fafc" strokeWidth="3" strokeLinecap="round" />
-                    <line x1="-7" y1="-2" x2="7" y2="-2" stroke="#f8fafc" strokeWidth="2" strokeLinecap="round" />
-                    <circle cx="0" cy="-20" r="2.5" fill="#f8fafc" />
+                    <line x1="-12" y1="16" x2="0" y2="-20" stroke="#111827" strokeWidth="3" strokeLinecap="round" />
+                    <line x1="12" y1="16" x2="0" y2="-20" stroke="#111827" strokeWidth="3" strokeLinecap="round" />
+                    <line x1="-7" y1="-2" x2="7" y2="-2" stroke="#111827" strokeWidth="2" strokeLinecap="round" />
+                    <circle cx="0" cy="-20" r="2.5" fill="#111827" />
                   </g>
-                  <text x="470" y="145" fill="#ffffff" fontSize="14">
+                  <text x="470" y="145" fill="#111827" fontSize="14">
                     12.45 km
                   </text>
                 </svg>
